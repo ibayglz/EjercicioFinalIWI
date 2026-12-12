@@ -1,0 +1,37 @@
+{
+  "bases": [
+    { "id": "espresso", "nombre": "Espresso", "precio": 180, "imagen": "assets/img/base-espresso.jpg", "soloFrio": false, "alturaCafe": 25 },
+    { "id": "doble", "nombre": "Doble espresso", "precio": 240, "imagen": "assets/img/base-doble.jpg", "soloFrio": false, "alturaCafe": 35 },
+    { "id": "coldbrew", "nombre": "Cold Brew", "precio": 320, "imagen": "assets/img/base-coldbrew.jpg", "soloFrio": true, "alturaCafe": 60 },
+    { "id": "filtrado", "nombre": "Café filtrado", "precio": 220, "imagen": "assets/img/base-filtrado.jpg", "soloFrio": false, "alturaCafe": 55 }
+  ],
+  "tamanos": [
+    { "id": "pequeno", "nombre": "Pequeño", "detalle": "240 ml", "precio": 0 },
+    { "id": "mediano", "nombre": "Mediano", "detalle": "350 ml", "precio": 50 },
+    { "id": "grande", "nombre": "Grande", "detalle": "470 ml", "precio": 90 }
+  ],
+  "leches": [
+    { "id": "sin-leche", "nombre": "Sin leche", "precio": 0 },
+    { "id": "entera", "nombre": "Leche entera", "precio": 0 },
+    { "id": "semidesnatada", "nombre": "Leche semidesnatada", "precio": 0 },
+    { "id": "desnatada", "nombre": "Leche desnatada", "precio": 0 },
+    { "id": "avena", "nombre": "Bebida de avena", "precio": 40 },
+    { "id": "soja", "nombre": "Bebida de soja", "precio": 40 }
+  ],
+  "temperaturas": [
+    { "id": "caliente", "nombre": "Caliente", "precio": 0 },
+    { "id": "hielo", "nombre": "Con hielo", "precio": 0 }
+  ],
+  "sabores": [
+    { "id": "vainilla", "nombre": "Vainilla", "precio": 40, "imagen": "assets/img/sabor-vainilla.jpg" },
+    { "id": "caramelo", "nombre": "Caramelo", "precio": 40, "imagen": "assets/img/sabor-caramelo.jpg" },
+    { "id": "avellana", "nombre": "Avellana", "precio": 40, "imagen": "assets/img/sabor-avellana.jpg" },
+    { "id": "chocolate", "nombre": "Chocolate", "precio": 40, "imagen": "assets/img/sabor-chocolate.jpg" }
+  ],
+  "extras": [
+    { "id": "extra-espresso", "nombre": "Extra de espresso", "precio": 70, "imagen": "assets/img/extra-espresso.jpg" },
+    { "id": "nata", "nombre": "Nata", "precio": 50, "imagen": "assets/img/extra-nata.jpg" },
+    { "id": "canela", "nombre": "Canela", "precio": 20, "imagen": "assets/img/extra-canela.jpg" },
+    { "id": "cacao", "nombre": "Cacao", "precio": 20, "imagen": "assets/img/extra-cacao.jpg" }
+  ]
+}

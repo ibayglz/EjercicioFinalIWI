@@ -1,0 +1,134 @@
+[
+  {
+    "id": "espresso-clasico",
+    "nombre": "Espresso clásico",
+    "categoria": "espresso",
+    "precio": 180,
+    "imagen": "assets/img/espresso-clasico.jpg",
+    "descripcion": "Treinta mililitros de café intenso con crema densa y final largo.",
+    "detalle": "Nuestro espresso de referencia. Extraemos cada taza en unos 28 segundos para equilibrar dulzor, acidez y cuerpo. Es la mejor forma de conocer el grano de la temporada.",
+    "destacado": false,
+    "base": "espresso"
+  },
+  {
+    "id": "ristretto",
+    "nombre": "Ristretto",
+    "categoria": "espresso",
+    "precio": 190,
+    "imagen": "assets/img/ristretto.jpg",
+    "descripcion": "Una extracción más corta y concentrada, con notas de cacao.",
+    "detalle": "Usamos la misma dosis de café que en el espresso, pero con menos agua. El resultado es una taza pequeña, más dulce y con mucho cuerpo.",
+    "destacado": false,
+    "base": "espresso"
+  },
+  {
+    "id": "cappuccino",
+    "nombre": "Cappuccino",
+    "categoria": "cappuccino",
+    "precio": 280,
+    "imagen": "assets/img/cappuccino.jpg",
+    "descripcion": "Espresso, leche vaporizada y una capa generosa de espuma sedosa.",
+    "detalle": "Un clásico italiano en proporciones iguales de café, leche y espuma. Lo servimos en taza de 180 ml para que la espuma mantenga su textura hasta el último sorbo.",
+    "destacado": true,
+    "base": "espresso"
+  },
+  {
+    "id": "cappuccino-cacao",
+    "nombre": "Cappuccino con cacao",
+    "categoria": "cappuccino",
+    "precio": 300,
+    "imagen": "assets/img/cappuccino-cacao.jpg",
+    "descripcion": "Nuestro cappuccino terminado con cacao puro espolvoreado.",
+    "detalle": "La espuma se corona con cacao en polvo sin azúcar, que aporta un toque amargo y aromático sin tapar el sabor del café.",
+    "destacado": false,
+    "base": "espresso"
+  },
+  {
+    "id": "cafe-latte",
+    "nombre": "Café latte",
+    "categoria": "latte",
+    "precio": 300,
+    "imagen": "assets/img/cafe-latte.jpg",
+    "descripcion": "Espresso suave con mucha leche cremosa y latte art.",
+    "detalle": "Una bebida amable y cremosa para cualquier momento del día. Nuestros baristas terminan cada taza con un dibujo de latte art.",
+    "destacado": false,
+    "base": "espresso"
+  },
+  {
+    "id": "latte-vainilla",
+    "nombre": "Latte de vainilla",
+    "categoria": "latte",
+    "precio": 340,
+    "imagen": "assets/img/latte-vainilla.jpg",
+    "descripcion": "Café latte con sirope de vainilla natural.",
+    "detalle": "Preparamos el sirope con vaina de vainilla y azúcar de caña. Aporta un dulzor suave que combina muy bien con la leche.",
+    "destacado": false,
+    "base": "espresso"
+  },
+  {
+    "id": "flat-white",
+    "nombre": "Flat White",
+    "categoria": "flat-white",
+    "precio": 320,
+    "imagen": "assets/img/flat-white.jpg",
+    "descripcion": "Doble ristretto con leche microtexturizada y poca espuma.",
+    "detalle": "Más café y menos leche que un latte. La leche se texturiza muy fina para que se integre con el café y deje una taza sedosa e intensa.",
+    "destacado": true,
+    "base": "doble"
+  },
+  {
+    "id": "flat-white-avena",
+    "nombre": "Flat White con avena",
+    "categoria": "flat-white",
+    "precio": 360,
+    "imagen": "assets/img/flat-white-avena.jpg",
+    "descripcion": "Nuestro flat white preparado con bebida de avena.",
+    "detalle": "La bebida de avena se texturiza casi igual que la leche y aporta un ligero sabor a cereal. Una opción vegetal con todo el cuerpo del flat white.",
+    "destacado": false,
+    "base": "doble"
+  },
+  {
+    "id": "cold-brew",
+    "nombre": "Cold Brew",
+    "categoria": "cold-brew",
+    "precio": 350,
+    "imagen": "assets/img/cold-brew.jpg",
+    "descripcion": "Café infusionado en frío durante 16 horas. Suave y refrescante.",
+    "detalle": "Dejamos reposar el café molido en agua fría durante 16 horas. Así obtenemos una bebida con poca acidez, dulce de forma natural y muy refrescante.",
+    "destacado": true,
+    "base": "coldbrew"
+  },
+  {
+    "id": "cold-brew-tonica",
+    "nombre": "Cold Brew con tónica",
+    "categoria": "cold-brew",
+    "precio": 390,
+    "imagen": "assets/img/cold-brew-tonica.jpg",
+    "descripcion": "Cold brew sobre tónica y hielo. Burbujeante y cítrico.",
+    "detalle": "Servimos el cold brew sobre tónica fría y hielo. Las burbujas resaltan las notas afrutadas del café. Ideal para el verano.",
+    "destacado": false,
+    "base": "coldbrew"
+  },
+  {
+    "id": "iced-latte",
+    "nombre": "Iced Latte",
+    "categoria": "iced-latte",
+    "precio": 340,
+    "imagen": "assets/img/iced-latte.jpg",
+    "descripcion": "Doble espresso con leche fría y hielo.",
+    "detalle": "Un latte pensado para los días de calor: doble espresso recién extraído sobre leche fría y mucho hielo.",
+    "destacado": false,
+    "base": "doble"
+  },
+  {
+    "id": "iced-caramel-latte",
+    "nombre": "Iced Caramel Latte",
+    "categoria": "iced-latte",
+    "precio": 380,
+    "imagen": "assets/img/iced-caramel-latte.jpg",
+    "descripcion": "Iced latte con caramelo casero.",
+    "detalle": "Preparamos el caramelo en casa con azúcar, nata y una pizca de sal. Lo mezclamos con el doble espresso antes de añadir la leche fría.",
+    "destacado": false,
+    "base": "doble"
+  }
+]

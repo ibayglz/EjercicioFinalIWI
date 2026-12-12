@@ -1,0 +1,8 @@
+[
+  { "id": "espresso", "nombre": "Espresso" },
+  { "id": "cappuccino", "nombre": "Cappuccino" },
+  { "id": "latte", "nombre": "Latte" },
+  { "id": "flat-white", "nombre": "Flat White" },
+  { "id": "cold-brew", "nombre": "Cold Brew" },
+  { "id": "iced-latte", "nombre": "Iced Latte" }
+]

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>KAFFY · Café de especialidad</title>
+  <!-- Metas -->
+  <meta charset="UTF-8">
+  <meta name="description" content="KAFFY, cafetería de especialidad. Descubre nuestra carta y crea tu propio café.">
+  <meta name="keywords" content="café de especialidad, cafetería, carta, personalizar café">
+  <meta name="author" content="Ibay González Zamarro">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/logos/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/logos/apple-touch-icon.png">
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+  <link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <!-- Scripts -->
+  <script src="vendor/jquery/jquery-4.0.0.min.js" defer></script>
+  <script src="vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+  <!-- Datos de la página -->
+  <script>
+    const rutaBase = "";
+    const idProducto = "";
+  </script>
+</head>
+<body>
+
+  <!-- Menú -->
+  <header class="fixed-top">
+    <nav class="navbar navbar-expand-lg menu" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="#inicio" title="Ir al inicio">
+          <img src="assets/logos/kaffy-logo-caramel.png" class="menu-logo" alt="KAFFY" width="134" height="30">
+        </a>
+        <div class="d-flex align-items-center gap-2 order-lg-last">
+          <span class="aviso-carrito d-none d-sm-inline" id="aviso-carrito"></span>
+          <button class="boton-carrito d-flex align-items-center gap-1" data-bs-toggle="offcanvas" data-bs-target="#carrito" title="Abrir el carrito">
+            <span class="material-symbols-outlined icono-carrito">shopping_bag</span>
+            <span class="d-none d-sm-inline">Carrito</span>
+            <span class="contador-carrito" id="contador-carrito">0</span>
+          </button>
+
+          <button class="navbar-toggler boton-hamburguesa" data-bs-toggle="collapse" data-bs-target="#menu-principal" title="Abrir el menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link menu-enlace" id="menu-inicio" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" id="menu-filosofia" href="#filosofia">Nuestra filosofía</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" id="menu-carta" href="#carta">Carta</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" id="menu-personaliza" href="#personaliza">Personaliza tu café</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" id="menu-contacto" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="principal">
+    <!-- Portada -->
+    <section class="portada d-flex min-vh-100" id="inicio">
+      <div class="row g-0 w-100 flex-column flex-lg-row">
+        <div class="col-lg-6 order-2 order-lg-1 d-flex align-items-center">
+          <div class="portada-texto container col-lg-10 ms-auto me-lg-0">
+            <h1 class="portada-titulo">Grano elegido.<br>Receta tuya.</h1>
+            <p class="portada-frase">Café de especialidad preparado al momento, como tú lo pidas.</p>
+            <p>En KAFFY cada taza empieza en el origen del grano y termina en tus manos.</p>
+            <div class="d-flex flex-wrap justify-content-center justify-content-sm-start gap-2 mt-4">
+              <a class="boton-principal" href="#personaliza">Crea tu café</a>
+              <a class="boton-borde boton-borde-claro" href="#carta">Descubre la carta</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-1 order-lg-2 flex-grow-1 portada-foto"></div>
+      </div>
+    </section>
+
+    <!-- Presentación -->
+    <section class="seccion fondo-claro">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-6">
+            <img class="foto-redondeada" src="assets/img/marca.jpg" alt="Barista preparando café en la barra" width="960" height="640" loading="lazy">
+          </div>
+          <div class="col-lg-6">
+            <h2>Una cafetería pequeña con ideas claras</h2>
+            <p class="mt-3">KAFFY nace para que disfrutar de un buen café sea sencillo. Elegimos granos de especialidad, los preparamos con cuidado y te dejamos decidir cómo quieres tu taza.</p>
+            <ul class="list-unstyled my-4">
+              <li class="compromiso"><span class="compromiso-titulo">Molido al momento</span><span class="texto-gris">Cada dosis se muele justo antes de prepararla.</span></li>
+              <li class="compromiso"><span class="compromiso-titulo">Bebidas vegetales en toda la carta</span><span class="texto-gris">Avena o soja en cualquier café que lleve leche.</span></li>
+              <li class="compromiso"><span class="compromiso-titulo">Precios claros</span><span class="texto-gris">Ves el total de tu bebida antes de pedirla.</span></li>
+            </ul>
+            <a class="boton-oscuro" href="#filosofia">Conoce nuestra filosofía</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filosofía -->
+    <section class="seccion fondo-oscuro" id="filosofia">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center mb-5">
+          <div class="col-lg-5">
+            <img class="foto-redondeada" src="assets/img/granos.jpg" alt="Granos de café tostados" width="960" height="636" loading="lazy">
+          </div>
+          <div class="col-lg-7">
+            <h2 class="titulo-caramelo">Nuestra filosofía</h2>
+            <h3 class="mt-4 titulo-caramelo">Qué entendemos por café de especialidad</h3>
+            <p>Para nosotros, un café de especialidad es aquel en el que se cuida cada detalle: el cultivo, la recolección, el tueste y la preparación. No buscamos un sabor fuerte, sino un sabor limpio, dulce y con personalidad.</p>
+            <p>Por eso no añadimos azúcar por defecto y te recomendamos probar cada café tal y como sale de la máquina.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-filosofia">
+              <div class="foto-filosofia" style="background-image: url('assets/img/cerezas.jpg');"></div>
+              <h3 class="titulo-caramelo">Selección de granos</h3>
+              <p class="texto-filosofia">Trabajamos con granos recolectados a mano cuando la cereza está madura y cambiamos de lote según la temporada para servir siempre café fresco.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-filosofia">
+              <div class="foto-filosofia" style="background-image: url('assets/img/preparacion.jpg');"></div>
+              <h3 class="titulo-caramelo">Calidad y preparación</h3>
+              <p class="texto-filosofia">Molemos cada dosis justo antes de prepararla, pesamos el café y controlamos el tiempo de extracción. Gestos pequeños que cambian mucho el resultado.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-filosofia">
+              <div class="foto-filosofia" style="background-image: url('assets/img/flat-white-avena.jpg');"></div>
+              <h3 class="titulo-caramelo">Personalización</h3>
+              <p class="texto-filosofia">Cada persona disfruta el café de una forma distinta. Te dejamos elegir la base, el tamaño, la leche, la temperatura y los toques finales.</p>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <article class="tarjeta-filosofia">
+              <div class="foto-filosofia" style="background-image: url('assets/img/experiencia.jpg');"></div>
+              <h3 class="titulo-caramelo">Experiencia del cliente</h3>
+              <p class="texto-filosofia">Queremos que KAFFY sea un sitio cómodo, para trabajar un rato o para llevar. Nuestro equipo te recomienda y te explica cada método.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Carta -->
+    <section class="seccion" id="carta">
+      <div class="container">
+        <div class="intro-seccion">
+          <h2>Nuestra carta</h2>
+          <p class="texto-gris">Cafés de especialidad para tomar calientes o con hielo. Filtra por categoría, abre la ficha de cada bebida o personalízala.</p>
+        </div>
+        <div class="d-flex flex-wrap gap-2 mb-3" id="filtros"></div>
+        <p class="texto-gris" id="resultado-filtro"></p>
+        <div class="row g-4" id="lista-productos"></div>
+      </div>
+    </section>
+
+    <!-- Personaliza tu café -->
+    <section class="seccion fondo-claro" id="personaliza">
+      <div class="container">
+        <div class="intro-seccion">
+          <h2>Personaliza tu café</h2>
+          <p class="texto-gris">Sigue los seis pasos. El vaso, el resumen y el precio se actualizan con cada elección.</p>
+        </div>
+        <div id="mensaje-configurador"></div>
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <section class="paso">
+              <h3 class="titulo-paso">1. Base del café</h3>
+              <p class="ayuda">Elige una. El Cold Brew solo se sirve con hielo.</p>
+              <div class="row g-2" id="opciones-base"></div>
+            </section>
+            <section class="paso">
+              <h3 class="titulo-paso">2. Tamaño</h3>
+              <p class="ayuda">Elige uno.</p>
+              <div class="row g-2" id="opciones-tamano"></div>
+            </section>
+            <section class="paso">
+              <h3 class="titulo-paso">3. Tipo de leche</h3>
+              <p class="ayuda">Elige una. Las bebidas vegetales tienen un pequeño suplemento.</p>
+              <div class="row g-2" id="opciones-leche"></div>
+            </section>
+            <section class="paso">
+              <h3 class="titulo-paso">4. Temperatura</h3>
+              <p class="ayuda">Elige una.</p>
+              <div class="row g-2" id="opciones-temperatura"></div>
+            </section>
+            <section class="paso">
+              <h3 class="titulo-paso">5. Sabores</h3>
+              <p class="ayuda">Opcional. Puedes elegir varios.</p>
+              <div class="row g-2" id="opciones-sabores"></div>
+            </section>
+            <section class="paso">
+              <h3 class="titulo-paso">6. Extras</h3>
+              <p class="ayuda">Opcional. Puedes elegir varios.</p>
+              <div class="row g-2" id="opciones-extras"></div>
+            </section>
+          </div>
+
+          <!-- Panel "Tu café" -->
+          <aside class="col-lg-5 align-self-lg-start sticky-bottom sticky-lg-top z-1 columna-resumen">
+            <div class="panel-resumen">
+              <div class="row g-3 align-items-center">
+                <div class="col-4 col-lg-5">
+                  <div class="vaso-zona">
+                    <div class="vaso" id="vaso">
+                      <div class="capa" id="capa-aire"></div>
+                      <div class="capa capa-nata" id="capa-nata"></div>
+                      <div class="capa capa-leche" id="capa-leche">
+                        <span id="hielo"><span class="cubo cubo-1"></span><span class="cubo cubo-2"></span><span class="cubo cubo-3"></span></span>
+                      </div>
+                      <div class="capa capa-cafe" id="capa-cafe"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-8 col-lg-7">
+                  <h3 class="titulo-resumen">Tu café</h3>
+                  <ul class="lista-resumen d-none d-lg-block" id="resumen"></ul>
+                  <p class="resumen-corto d-lg-none" id="resumen-corto"></p>
+                  <p class="resumen-total">Total <span class="precio" id="precio-total">0,00 €</span></p>
+                </div>
+              </div>
+              <div class="row g-2">
+                <div class="col-6">
+                  <button class="boton-oscuro boton-resumen w-100" id="btn-anadir-personalizado">Añadir al carrito</button>
+                </div>
+                <div class="col-6">
+                  <button class="boton-borde boton-resumen w-100" id="btn-reiniciar">Reiniciar</button>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="seccion" id="contacto">
+      <div class="container">
+        <div class="intro-seccion">
+          <h2>Contacto</h2>
+          <p class="texto-gris">¿Tienes una pregunta o una sugerencia? Escríbenos y te responderemos lo antes posible.</p>
+        </div>
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <form class="formulario" action="gracias.html" method="get">
+              <label class="formulario-etiqueta" for="nombre">Nombre</label>
+              <input class="campo" type="text" id="nombre" name="nombre" maxlength="60" placeholder="Tu nombre">
+
+              <label class="formulario-etiqueta" for="email">Correo electrónico</label>
+              <input class="campo" type="email" id="email" name="email" maxlength="80" placeholder="nombre@correo.com">
+
+              <label class="formulario-etiqueta" for="asunto">Asunto</label>
+              <input class="campo" type="text" id="asunto" name="asunto" maxlength="80" placeholder="Por ejemplo: pedido para un grupo">
+
+              <label class="formulario-etiqueta" for="mensaje">Mensaje</label>
+              <textarea class="campo" id="mensaje" name="mensaje" rows="5" cols="40" placeholder="Escribe aquí tu mensaje"></textarea>
+
+              <input class="boton-oscuro" type="submit" value="Enviar mensaje">
+            </form>
+          </div>
+
+          <div class="col-lg-5">
+            <img class="foto-redondeada mb-4" src="assets/img/local.jpg" alt="Interior luminoso de una cafetería con bicicletas junto a la pared" width="960" height="640" loading="lazy">
+            <h3>Datos de contacto</h3>
+            <dl>
+              <dt>Dirección</dt>
+              <dd>Calle del Pez 21, 28004 Madrid</dd>
+              <dt>Correo</dt>
+              <dd>kaffyshop@gmail.com</dd>
+              <dt>Teléfono</dt>
+              <dd>663 264 510</dd>
+              <dt>Horario</dt>
+              <dd>De lunes a domingo, de 8:00 a 20:00</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gracias por tu compra -->
+  <section class="portada min-vh-100" id="gracias-compra" style="display: none;">
+    <div class="container gracias">
+      <img class="gracias-logo" src="assets/logos/kaffy-simbolo-caramel.png" alt="" width="90" height="95">
+      <h1 class="portada-titulo">¡Gracias por tu compra!</h1>
+      <p class="portada-frase" id="resumen-compra"></p>
+      <p>Tu café estará listo en la barra en unos 10 minutos.</p>
+      <a class="boton-principal mt-3" href="#inicio" id="btn-volver-tienda">Volver a la tienda</a>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="pie" id="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <img class="pie-logo" src="assets/logos/kaffy-logo-caramel.png" alt="KAFFY" width="150" height="34">
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="pie-titulo">Navegación</h2>
+          <ul class="pie-lista">
+            <li><a class="pie-enlace" href="#inicio">Inicio</a></li>
+            <li><a class="pie-enlace" href="#filosofia">Nuestra filosofía</a></li>
+            <li><a class="pie-enlace" href="#carta">Carta</a></li>
+            <li><a class="pie-enlace" href="#personaliza">Personaliza tu café</a></li>
+            <li><a class="pie-enlace" href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="pie-titulo">Contacto</h2>
+          <ul class="pie-lista">
+            <li>Calle del Pez 21, 28004 Madrid</li>
+            <li>kaffyshop@gmail.com</li>
+            <li>663 264 510</li>
+            <li>De lunes a domingo, de 8:00 a 20:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="pie-titulo">Síguenos</h2>
+          <ul class="pie-lista">
+            <li><a class="pie-enlace" href="https://www.instagram.com/" target="_blank" title="Abrir Instagram">Instagram</a></li>
+            <li><a class="pie-enlace" href="https://www.facebook.com/" target="_blank" title="Abrir Facebook">Facebook</a></li>
+            <li><button class="boton-texto pie-enlace" id="btn-creditos" data-bs-toggle="modal" data-bs-target="#modal-creditos">Créditos de las imágenes</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">&copy; 2026 KAFFY. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Carrito -->
+  <aside class="offcanvas offcanvas-end" id="carrito">
+    <div class="offcanvas-header cabecera-carrito">
+      <h2 class="offcanvas-title h4 titulo-carrito">Tu pedido</h2>
+      <button class="btn-close btn-close-white" data-bs-dismiss="offcanvas" title="Cerrar el carrito"></button>
+    </div>
+    <div class="offcanvas-body" id="lineas-carrito"></div>
+    <div class="pie-carrito" id="pie-carrito">
+      <p>Total <span class="precio" id="total-carrito">0,00 €</span></p>
+      <button class="boton-oscuro w-100 mb-2" id="btn-finalizar" data-bs-dismiss="offcanvas">Finalizar pedido</button>
+      <button class="boton-texto w-100" id="btn-vaciar">Vaciar carrito</button>
+    </div>
+  </aside>
+
+  <!-- Créditos de las imágenes -->
+  <div class="modal fade" id="modal-creditos">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4">Créditos de las imágenes</h2>
+          <button class="btn-close" data-bs-dismiss="modal" title="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="texto-gris">Todas las fotografías tienen licencia libre (CC0 o CC BY) y se obtuvieron a través de Openverse.</p>
+          <ul class="small" id="lista-creditos"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

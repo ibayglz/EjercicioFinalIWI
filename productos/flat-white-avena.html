@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Flat White con avena · KAFFY</title>
+  <!-- Metas -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Nuestro flat white preparado con bebida de avena.">
+  <meta name="keywords" content="café de especialidad, cafetería, carta, personalizar café">
+  <meta name="author" content="Ibay González Zamarro">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/logos/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/logos/apple-touch-icon.png">
+  <!-- Fuentes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Fredoka:wght@600&display=swap" rel="stylesheet">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+  <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="../css/styles.css">
+  <!-- Scripts -->
+  <script src="../vendor/jquery/jquery-4.0.0.min.js" defer></script>
+  <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
+  <!-- Datos de la página -->
+  <script>
+    const rutaBase = "../";
+    const idProducto = "flat-white-avena";
+  </script>
+</head>
+<body>
+
+  <!-- Menú -->
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg menu" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand" href="../index.html#inicio" title="Ir al inicio">
+          <img src="../assets/logos/kaffy-logo-caramel.png" class="menu-logo" alt="KAFFY" width="134" height="30">
+        </a>
+        <div class="d-flex align-items-center gap-2 order-lg-last">
+
+          <button class="navbar-toggler boton-hamburguesa" data-bs-toggle="collapse" data-bs-target="#menu-principal" title="Abrir el menú">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="menu-principal">
+          <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link menu-enlace" href="../index.html#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" href="../index.html#filosofia">Nuestra filosofía</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" href="../index.html#carta">Carta</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" href="../index.html#personaliza">Personaliza tu café</a></li>
+          <li class="nav-item"><a class="nav-link menu-enlace" href="../index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="seccion">
+      <div class="container">
+        <a class="boton-texto mb-4 d-inline-block" href="../index.html#carta">Volver a la carta</a>
+        <!-- Ficha del producto -->
+        <article id="detalle-producto"></article>
+      </div>
+    </section>
+
+    <!-- Relacionados -->
+    <section class="seccion fondo-claro" id="seccion-relacionados">
+      <div class="container">
+        <h2 class="intro-seccion">También te puede gustar</h2>
+        <div class="row g-4" id="relacionados"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <img class="pie-logo" src="../assets/logos/kaffy-logo-caramel.png" alt="KAFFY" width="150" height="34">
+        </div>
+        <div class="col-6 col-lg-2">
+          <h2 class="pie-titulo">Navegación</h2>
+          <ul class="pie-lista">
+            <li><a class="pie-enlace" href="../index.html#inicio">Inicio</a></li>
+            <li><a class="pie-enlace" href="../index.html#filosofia">Nuestra filosofía</a></li>
+            <li><a class="pie-enlace" href="../index.html#carta">Carta</a></li>
+            <li><a class="pie-enlace" href="../index.html#personaliza">Personaliza tu café</a></li>
+            <li><a class="pie-enlace" href="../index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-3">
+          <h2 class="pie-titulo">Contacto</h2>
+          <ul class="pie-lista">
+            <li>Calle del Pez 21, 28004 Madrid</li>
+            <li>kaffyshop@gmail.com</li>
+            <li>663 264 510</li>
+            <li>De lunes a domingo, de 8:00 a 20:00</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h2 class="pie-titulo">Síguenos</h2>
+          <ul class="pie-lista">
+            <li><a class="pie-enlace" href="https://www.instagram.com/" target="_blank" title="Abrir Instagram">Instagram</a></li>
+            <li><a class="pie-enlace" href="https://www.facebook.com/" target="_blank" title="Abrir Facebook">Facebook</a></li>
+            <li><button class="boton-texto pie-enlace" id="btn-creditos" data-bs-toggle="modal" data-bs-target="#modal-creditos">Créditos de las imágenes</button></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-legal">&copy; 2026 KAFFY. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Créditos de las imágenes -->
+  <div class="modal fade" id="modal-creditos">
+    <div class="modal-dialog modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h4">Créditos de las imágenes</h2>
+          <button class="btn-close" data-bs-dismiss="modal" title="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p class="texto-gris">Todas las fotografías tienen licencia libre (CC0 o CC BY) y se obtuvieron a través de Openverse.</p>
+          <ul class="small" id="lista-creditos"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
